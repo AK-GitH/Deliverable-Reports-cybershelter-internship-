@@ -1,0 +1,8 @@
+Curl equivalent of ip_info.py
+
+curl.exe https://ipinfo.io/8.8.8.8/json
+
+Calls the same ipinfo.io API as ip_info.py and returns the details of the IP as JSON
+Replace 8.8.8.8 with any IP to look it up
+Add -i to also see the status code and headers
+On Kali or Linux use curl instead of curl.exe
