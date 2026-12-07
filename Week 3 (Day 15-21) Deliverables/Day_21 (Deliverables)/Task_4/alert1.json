@@ -1,0 +1,21 @@
+{
+  "alert": {
+    "id": "ALRT-1042",
+    "time": "2026-12-07T10:15:00Z",
+    "rule": {
+      "name": "Port scan detected",
+      "severity": "high"
+    }
+  },
+  "source": {
+    "ip": "45.33.32.156",
+    "geo": {
+      "country": "US",
+      "city": "Fremont"
+    }
+  },
+  "destination": {
+    "ip": "192.168.56.101",
+    "port": 22
+  }
+}

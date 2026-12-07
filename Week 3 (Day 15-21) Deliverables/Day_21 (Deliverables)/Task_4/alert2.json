@@ -1,0 +1,21 @@
+{
+  "alert": {
+    "id": "ALRT-2077",
+    "time": "2026-12-07T22:40:00Z",
+    "rule": {
+      "name": "SSH brute force attempt",
+      "severity": "critical"
+    }
+  },
+  "source": {
+    "ip": "103.21.244.10",
+    "geo": {
+      "country": "IN",
+      "city": "Mumbai"
+    }
+  },
+  "destination": {
+    "ip": "192.168.56.102",
+    "port": 3389
+  }
+}
