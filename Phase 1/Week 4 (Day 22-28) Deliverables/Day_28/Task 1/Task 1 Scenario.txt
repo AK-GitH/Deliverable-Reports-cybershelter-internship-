@@ -1,0 +1,14 @@
+Task 1 - Incident Scenario
+
+SwiftCargo is a mid-sized delivery company. All customer orders and delivery addresses are stored in one central database that the drivers' app reads from every morning.
+
+In March, a new intern joined the IT team. To save time, the IT manager gave the intern the same database account used by senior developers instead of creating a limited one. This account could read, edit and delete any record in the live database.
+
+Two weeks later the intern's laptop was infected with malware after he downloaded a "free" PDF editor. The malware stole the saved database login from the laptop. Over the next three days the attacker used the account to quietly change around 400 delivery addresses to addresses they controlled.
+
+Nobody could log in as the attacker without the stolen account, and the database stayed online the whole time. The problem was only noticed when customers started calling to say their parcels never arrived, and the company could not tell which addresses were real anymore without checking each order by hand.
+
+Question
+1. What is the primary CIA impact?
+2. Which AAA control failed?
+3. Recommend one defence-in-depth control that would have reduced the damage.
