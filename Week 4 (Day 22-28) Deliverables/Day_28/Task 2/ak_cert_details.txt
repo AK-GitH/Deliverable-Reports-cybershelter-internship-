@@ -1,0 +1,73 @@
+Certificate:
+    Data:
+        Version: 3 (0x2)
+        Serial Number:
+            72:a0:6b:e1:2f:37:6f:ed:af:08:a8:e4:6a:46:dc:5b:11:46:0f:fc
+        Signature Algorithm: sha256WithRSAEncryption
+        Issuer: C=AE, ST=Dubai, L=Dubai, O=AK Labs, OU=Security, CN=aklabs.local
+        Validity
+            Not Before: Dec 14 00:12:27 2026 GMT
+            Not After : Dec 14 00:12:27 2027 GMT
+        Subject: C=AE, ST=Dubai, L=Dubai, O=AK Labs, OU=Security, CN=aklabs.local
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+                Public-Key: (3072 bit)
+                Modulus:
+                    00:c0:62:f4:53:14:c9:19:6e:8b:5f:0e:57:28:79:
+                    55:11:f3:1f:e4:31:39:a2:85:7f:a2:dc:a6:5c:a7:
+                    73:3b:14:82:54:78:61:23:41:ce:61:12:9e:2c:b3:
+                    67:b3:d6:e1:e3:65:13:6f:2a:58:a0:2b:8f:21:49:
+                    07:b1:d6:d6:8a:e9:21:5d:6f:75:ce:20:ee:e3:d4:
+                    4d:db:11:b1:c7:ba:32:2f:31:1e:42:9a:bc:e7:8b:
+                    7b:8a:99:e8:d1:5b:e6:9d:95:d3:3a:d8:1a:7d:38:
+                    ea:bb:65:cb:ee:e3:e7:81:d4:d4:83:e0:ac:ab:36:
+                    c6:f9:7d:57:4c:14:ba:b2:ee:4d:b6:c2:0b:3f:5b:
+                    91:ed:ed:b1:90:43:1e:ec:f1:1d:e9:b0:e2:28:a1:
+                    cd:ea:84:98:0d:2d:e1:06:a0:43:fb:05:21:01:00:
+                    8e:ef:35:b6:84:f9:13:a4:0f:30:17:c8:36:1a:43:
+                    16:72:e2:d8:97:5a:92:47:87:d1:09:d6:5a:8d:69:
+                    34:7a:57:98:6f:17:7c:e2:54:3a:30:5c:17:f1:2f:
+                    51:d6:15:3e:59:51:0f:b4:54:b7:68:7c:c6:98:fe:
+                    b6:3f:9a:38:85:51:39:41:12:a7:65:c2:96:a5:92:
+                    f8:cb:f6:52:06:b3:54:e2:f9:f2:f2:c8:34:22:f7:
+                    6f:ff:24:ea:09:d9:57:55:be:e8:f2:2f:68:79:53:
+                    af:21:cf:91:1a:0b:27:06:fb:1c:4f:91:8b:98:a7:
+                    26:27:8e:e6:f4:ac:d1:f0:12:0f:69:42:ad:27:2c:
+                    5f:4f:0c:ba:d6:9c:9f:5c:3d:10:7d:2b:ef:71:12:
+                    37:d7:da:25:0b:ed:b4:37:fb:5c:54:4f:55:99:c0:
+                    c3:19:68:bc:f4:12:3e:85:3a:ea:17:8b:0b:75:e7:
+                    99:11:02:8a:99:d6:23:c4:5a:f5:19:44:a2:9c:db:
+                    ca:16:e2:19:6b:fa:27:bf:25:8f:39:aa:38:27:d6:
+                    bc:31:37:88:8a:bb:f5:f5:2c:5f
+                Exponent: 65537 (0x10001)
+        X509v3 extensions:
+            X509v3 Subject Key Identifier: 
+                6D:B4:ED:5F:20:E6:67:F5:8A:9E:1D:DC:9D:53:CF:6A:49:9C:5B:7B
+            X509v3 Authority Key Identifier: 
+                6D:B4:ED:5F:20:E6:67:F5:8A:9E:1D:DC:9D:53:CF:6A:49:9C:5B:7B
+            X509v3 Basic Constraints: critical
+                CA:TRUE
+    Signature Algorithm: sha256WithRSAEncryption
+    Signature Value:
+        af:74:77:0a:a7:a2:7c:ec:0d:49:bc:8c:a5:3e:b1:9d:b1:77:
+        50:c3:3c:0f:d7:2f:cd:84:66:aa:0c:05:df:ba:04:23:ce:31:
+        cb:5c:de:82:a7:31:6c:22:72:ff:36:43:3f:91:f6:14:6d:28:
+        bb:b8:71:9d:f1:9f:5b:38:55:7c:d5:1f:13:51:de:e0:29:8e:
+        17:26:50:e5:d3:2f:9a:c2:65:16:17:d7:57:e6:46:40:62:60:
+        dd:81:0e:0c:58:e8:fd:89:79:11:a0:83:d1:43:13:0b:28:cf:
+        06:08:ab:03:8b:fe:6a:7a:ce:3b:5c:f6:aa:ce:44:4a:18:27:
+        1c:80:cf:5f:45:37:ff:e5:87:51:ab:07:ef:cf:86:3e:ff:40:
+        9b:d2:4d:ef:f8:f6:35:ff:c7:67:c3:e7:23:41:1f:51:2f:d3:
+        09:ce:50:3d:b6:a3:ab:b3:5f:9f:6d:4a:1b:79:db:f7:98:c3:
+        1f:f4:9c:a4:2e:ac:19:a1:8a:1f:54:99:52:93:d0:04:d3:23:
+        b4:68:55:b0:f2:04:41:4f:16:75:35:c6:6a:d5:a3:d4:fb:b8:
+        03:e9:13:e3:6e:8c:5a:ec:13:b2:d1:af:55:d2:e0:dc:89:a7:
+        3a:cb:be:c8:a1:88:a7:cf:6c:c8:dd:e8:0c:73:8a:3e:80:21:
+        d8:b8:a5:6b:5e:8a:dc:b6:88:4a:d0:58:f8:bc:dd:72:9c:14:
+        09:fc:59:9c:a0:c3:0c:f9:09:a5:52:12:b7:be:bf:9d:e1:01:
+        a6:4a:6a:58:58:ec:af:dc:7b:6b:fd:dc:51:75:2d:5b:c9:cf:
+        36:e0:8a:74:ae:4e:ee:6f:06:87:be:d6:5a:a3:c4:45:8a:d7:
+        33:97:a2:f9:2b:ac:1b:be:d5:87:16:a5:92:7b:35:09:8c:2c:
+        04:22:5c:c8:e1:c2:f0:6a:be:26:82:d4:1c:18:de:d7:b5:0d:
+        12:b4:f9:6e:d0:58:42:bb:a5:42:91:3b:b3:ff:90:91:c4:ec:
+        1e:da:b8:d6:eb:4b
