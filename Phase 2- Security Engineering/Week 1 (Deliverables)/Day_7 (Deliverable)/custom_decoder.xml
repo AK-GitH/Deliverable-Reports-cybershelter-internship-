@@ -1,0 +1,5 @@
+<decoder name="C.D.">
+  <prematch type="pcre2">^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2} \[AUTH\] </prematch>
+  <regex type="pcre2">^(\S+) \[AUTH\] user=(\S+) src=(\S+) action=(\S+)</regex>
+  <order>timestamp, user, src_ip, action</order>
+</decoder>
