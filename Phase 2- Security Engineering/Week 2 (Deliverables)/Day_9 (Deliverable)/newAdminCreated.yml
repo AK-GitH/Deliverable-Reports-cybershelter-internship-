@@ -1,0 +1,20 @@
+title: New Local Admin Account Created
+status: test
+description: Detects when a new account is created or an account is added to the group for admin permissions.
+references:
+    - https://attack.mitre.org/techniques/T1136/001/
+author: AK
+date: 2027-01-01
+logsource:
+    product: windows
+    service: security
+detection:
+    selection_new:
+        EventID: 4720
+    selection_admin:
+        EventID: 4732
+        TargetUserName: 'Administrators'
+    condition: selection_new or selection_admin
+falsepositives:
+    - IT staff setting up a new account.
+level: high

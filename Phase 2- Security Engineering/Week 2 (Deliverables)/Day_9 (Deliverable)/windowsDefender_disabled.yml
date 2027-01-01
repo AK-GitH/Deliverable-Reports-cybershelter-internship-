@@ -1,0 +1,19 @@
+title: Windows Defender Disabled
+status: test
+description: Notify when the Windows Defender is switched off.
+references:
+    - https://learn.microsoft.com/en-us/defender-endpoint/troubleshoot-microsoft-defender-antivirus
+author: AK
+date: 2027-01-01
+logsource:
+    product: windows
+    service: windefend
+detection:
+    selection:
+        EventID: 5001
+    filter:
+        Computer: 'TEST-PC'
+    condition: selection and not filter
+falsepositives:
+    - IT staff turning it off for testing or to install another antivirus.
+level: high
